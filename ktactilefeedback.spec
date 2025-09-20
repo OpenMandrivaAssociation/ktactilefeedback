@@ -14,6 +14,7 @@ BuildSystem:	cmake
 BuildOption:	-DKDE_INSTALL_USE_QT_SYS_PATHS:BOOL=ON
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(Qt6Core)
+BuildRequires:	cmake(Qt6Multimedia)
 BuildRequires:	cmake(Qt6Qml)
 BuildRequires:	cmake(Qt6Test)
 
