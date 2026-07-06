@@ -4,7 +4,7 @@
 
 Name:		ktactilefeedback
 Version:	0.0.0~20250920
-Release:	2
+Release:	3
 Source0:	https://invent.kde.org/jbbgameich/ktactilefeedback/-/archive/master/ktactilefeedback-master.tar.bz2#/ktactilefeedback-%{version}.tar.bz2
 Summary:	Library for haptic feedback on mobile devices
 URL:		https://invent.kde.org/jbbgameich/ktactilefeedback
